@@ -1,4 +1,4 @@
-# VoyaTrace — Germany Visa Compliance Prototype
+# VoyaTrace — Visa Compliance Prototype
 
 Evidence-aware visa document checker. Streamlit + Supabase pgvector + Gemini.
 
